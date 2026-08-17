@@ -1,0 +1,70 @@
+# backend/static/style.css
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.container {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    width: 400px;
+    max-width: 100%;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+.chat-box {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    height: 60vh;
+    max-height: 500px;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+    background: #fff;
+}
+.messages {
+    flex: 1;
+    margin-bottom: 10px;
+}
+.message {
+    padding: 8px 12px;
+    margin: 5px 0;
+    border-radius: 12px;
+    max-width: 80%;
+}
+.user {
+    background-color: #d1e7dd;
+    align-self: flex-end;
+}
+.bot {
+    background-color: #c3e6cb;
+    align-self: flex-start;
+}
+.chat-form {
+    display: flex;
+    margin-top: 10px;
+}
+.chat-form input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+.chat-form button {
+    padding: 10px 15px;
+    margin-left: 5px;
+    border: none;
+    border-radius: 4px;
+    background-color: #28a750;
+    color: white;
+    cursor: pointer;
+}
+.chat-form button:hover {
+    background-color: #218838;
+}

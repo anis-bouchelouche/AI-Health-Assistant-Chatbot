@@ -1,0 +1,8 @@
+services:
+  web:
+    build: ./backend
+    ports:
+      - "8000:8000"
+    environment:
+      - OPENAI_API_KEY=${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}
+    restart: unless-stopped
