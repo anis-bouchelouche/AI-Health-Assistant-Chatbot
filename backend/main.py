@@ -80,9 +80,6 @@ def answer_health_question(payload: QARequest):
         return {"question": payload.question, "answer": "I’m sorry, I can only help with health‑related questions."}
     try:
         response = client.chat.completions.create(
-            # gpt-3.5-turbo is deprecated and OpenAI shuts it down Oct 23, 2026 -
-            # gpt-5-mini is the current cost-efficient replacement. Double check
-            # OpenAI's model list before you ship, since this moves fast.
             model="gpt-5-mini",
             messages=[
                 {"role": "system", "content": "You are a helpful health assistant. Provide concise, factual answers limited to health topics. Keep responses under 200 words."},
